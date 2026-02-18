@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ttF8LaKz)
 # FLAPPY BIRD — PA0
     A Programming Assignment by Anthony Torres
 
@@ -13,16 +14,16 @@ The project is designed as an introductory programming assignment (PA0). Most of
 ## 👥 Team Information
 
 ### Partner #1
-- **Name:**
-- **Student Number:**
-- **Email:**
+- **Name: Jesus G. Colon Fernandez
+- **Student Number:802 25 2597
+- **Email:jesus.colon23@edu.pr
 
 ### Partner #2
-- **Name:**
-- **Student Number:**
-- **Email:**
+- **Name:Adrian J. Borrero
+- **Student Number:802 25 9830
+- **Email:adrian.borrero1@upr.edu
 
 ## ⭐ Bonus Features (Optional)
 List and briefly describe any additional features or enhancements implemented beyond the basic requirements.
-- Bonus Feature 1
-- Bonus Feature 2
+- Bonus Feature 1 = Background music
+- Bonus Feature 2 = Character and background images
